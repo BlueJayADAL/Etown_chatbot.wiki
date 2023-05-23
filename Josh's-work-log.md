@@ -1,12 +1,16 @@
-# Josh's work log 
-
 ---
 
-05/22/2023
+## 05/22/2023
 
-[example](https://github.com/MattGroho/NLPTalk)
+**Goal**: ... 
 
 - item1
 - item2
 
-[Etown webpage](https://www.etown.edu)
+---
+
+## References:
+1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
+
+---
+
