@@ -1,6 +1,6 @@
 
 ---
-# 5/22/2023
+## 5/22/2023
 - Copied the template from [Zahid Khawaja](https://github.com/zahidkhawaja/langchain-chat-nextjs). Ran into some issues with his api implementation. 
 - Question on how to format the .env file. 
 ---
