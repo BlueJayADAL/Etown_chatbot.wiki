@@ -11,6 +11,7 @@
 ---
 
 ## References:
+[1]: <https://github.com/zahidkhawaja/langchain-chat-nextjs> "LangChain Chat - Next.js"
 - [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
 - [GPT4 & LangChain Chatbot for large PDF docs](https://github.com/mayooear/gpt4-pdf-chatbot-langchain)
 
