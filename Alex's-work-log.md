@@ -8,10 +8,17 @@
 - Managed to get the bot working using code from [mayooear](https://github.com/mayooear/gpt4-pdf-chatbot-langchain).
 
 ---
+## 5/23/2023
+
+- Spent time learning about training ai. I followed a tutorial by [Arjun Sha](https://beebom.com/how-train-ai-chatbot-custom-knowledge-base-chatgpt-api/) and managed to get responses in another application based on training data from [NLPTalk](https://github.com/MattGroho/NLPTalk). 
+- Next I want to implement this training data into this application. Before this happens we should expand upon the training data.
+- I also spent some time eliminating the pdf/source document code as I do not see it being useful for the Etown Chatbot
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
 2. [GPT4 & LangChain Chatbot for large PDF docs](https://github.com/mayooear/gpt4-pdf-chatbot-langchain)
+3. [How to Train an AI Chatbot With Custom Knowledge Base Using ChatGPT API](https://beebom.com/how-train-ai-chatbot-custom-knowledge-base-chatgpt-api/)
 
 ---
 
