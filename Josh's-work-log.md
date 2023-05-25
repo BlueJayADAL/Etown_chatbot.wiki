@@ -37,13 +37,13 @@
 
 ## 05/25/2023
 
-**Goal**: Work on building unity code and integrating custom scripts within unity
+**Goal**: Work on building unity code and integrating custom scripts within unity, work on integrating 3D scans into unity game
 
-- 
-- 
--
+- Got a very light version of the VR game running on the headset, very basic however it does work.
+- Managed to integrate a 3D object into the VR game, hopefully a full scale room model can be done next.
+- Worked on general unity skills
 
-**Issues**: 
+**Issues**: Still working on getting the 3D meshing to look good, probably need to take an even greater amount of pictures in order to get a better fidelity, going to attempt a rudimentary room scan tomorrow.
 
 ---
 
