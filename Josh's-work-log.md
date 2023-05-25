@@ -23,8 +23,35 @@
 
 ---
 
+## 05/24/2023
+
+**Goal**: Continue work on unity side of code and start to look for 3D photogrammetry software that can help with the process
+
+- Meshroom looks like the photogrammetry software I will go with for the time being, I can export the results to blender and then to unity to get a pretty good looking play space, the more photos the better
+- Continued to research into unity and started to build smaller test games
+-looked into file conversion software for the HEIC files that my phone produces
+
+**Issues**: Meshroom is painfully slow at processing the 3D mesh maps, might be something best left to process overnight instead of waiting for each mesh to finish, learning unity is a tad bit slow at the time being but progress it being made. Converting HEIC files from my Iphone is a little bit of a pain but I think I have a good work around
+
+---
+
+## 05/25/2023
+
+**Goal**: Work on building unity code and integrating custom scripts within unity
+
+- 
+- 
+-
+
+**Issues**: 
+
+---
+
+
 ## References:
 1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
-
+2. -[Meshroom Tutorials](https://medium.com/realities-io/getting-started-with-photogrammetry-d0a6ee40cb72)
+   -[-](https://medium.com/realities-io/getting-started-with-photogrammetry-part-2-f957c9e8d61d)
+   -[-](https://www.kodeco.com/9559662-using-meshroom-to-insert-real-life-objects-in-unity)
 ---
 
