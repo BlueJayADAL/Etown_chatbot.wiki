@@ -21,13 +21,14 @@
 ---
 ## 5/25/2023
 
-
+- Re-added some of the pdf functionality and ingested data from [NLPTalk](https://github.com/MattGroho/NLPTalk/blob/master/data/EtownQAData.csv) so now the bot can find that information in the Pinecone Vector database when it searches for relevant information
+- Spent time researching MondoDB as we are planning to use it to store questions asked by users so we can better understand what questions people want answered about Etown and what knowledge we should be providing to the bot so it can answer more effectively
 ---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
 2. [GPT4 & LangChain Chatbot for large PDF docs](https://github.com/mayooear/gpt4-pdf-chatbot-langchain)
 3. [How to Train an AI Chatbot With Custom Knowledge Base Using ChatGPT API](https://beebom.com/how-train-ai-chatbot-custom-knowledge-base-chatgpt-api/)
-
+4. [NLPTalk](https://github.com/MattGroho/NLPTalk)
 ---
 
