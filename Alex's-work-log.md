@@ -16,8 +16,8 @@
 ---
 ## 5/24/2023
 
--Created basic flowchart of chatbot program
--Looking into how we can use training data and old chat data to more efficiently answer questions. Right now we are searching the Pinecone Vector storage for useful information but we are not sending anything to be stored in pinecone.
+- Created basic flowchart of chatbot program
+- Looking into how we can use training data and old chat data to more efficiently answer questions. Right now we are searching the Pinecone Vector storage for useful information but we are not sending anything to be stored in pinecone.
 ---
 ## 5/25/2023
 
