@@ -14,6 +14,15 @@
 - Next I want to implement this training data into this application. Before this happens we should expand upon the training data.
 - I also spent some time eliminating the pdf/source document code as I do not see it being useful for the Etown Chatbot
 ---
+## 5/24/2023
+
+-Created basic flowchart of chatbot program
+-Looking into how we can use training data and old chat data to more efficiently answer questions. Right now we are searching the Pinecone Vector storage for useful information but we are not sending anything to be stored in pinecone.
+---
+## 5/25/2023
+
+
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
