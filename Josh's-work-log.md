@@ -47,6 +47,18 @@
 
 ---
 
+## 05/25/2023
+
+**Goal**: Further work in unity and getting room scale 3D scan into Unity
+
+- Built upon previous days work and started adding basic game components to the unity game
+- Got a crude 3D room scale scan into the unity game
+- Worked on general unity skills
+
+**Issues**: 3D scans still don't look the best and I'm having some issues getting textures to look the same between unity and blender.
+
+---
+
 
 ## References:
 1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
