@@ -24,6 +24,16 @@
 - Re-added some of the pdf functionality and ingested data from [NLPTalk](https://github.com/MattGroho/NLPTalk/blob/master/data/EtownQAData.csv) so now the bot can find that information in the Pinecone Vector database when it searches for relevant information
 - Spent time researching MondoDB as we are planning to use it to store questions asked by users so we can better understand what questions people want answered about Etown and what knowledge we should be providing to the bot so it can answer more effectively
 ---
+## 5/26/2023
+
+- Managed to somehow break everything. Now I am having trouble with Pinecone. I tried to wipe the vectors because I wanted to shrink the text chunks when ingesting. I tried creating a new index but it does not seem to work.
+- Also struggling to get MongoDB to work as a place to store questions.
+---
+## 5/30/2023
+
+- Over the weekend I managed to fix my issues with Pinecone. Apparently it is just finicky and the indexes do not always work when created. I saw other people were having similar issues so in order to fix I just created a new index until it worked.
+- I was having a lot of issues with storing questions in MongoDB. after spending most of today on it I figured out that the way we were trying to do it does not work directly in the browser. Changed it to work like an API route and it is sending user questions to the database now that the function is being handles on the server side.
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
