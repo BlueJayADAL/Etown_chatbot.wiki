@@ -36,6 +36,7 @@
 - I was having a lot of issues with storing questions in MongoDB. after spending most of today on it I figured out that the way we were trying to do it does not work directly in the browser. Changed it to work like an API route and it is sending user questions to the database now that the function is being handles on the database side.
 
 **Issues**: Wrong implementation of mongoDB that was not compatible when working directly in the browser.
+
 ---
 ## 5/31/2023
 
@@ -44,6 +45,7 @@
 - Added a report button on bot responses. If a response is incorrect or uninformative, the user can click on the report button and it will send the question the user asked and the response to a different mongoDB collection named badResponse.
 
 **Issues**: I have a very minor css issue that makes the bot responses wrap the last word of each response
+
 ---
 
 ## References:
