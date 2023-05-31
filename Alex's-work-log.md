@@ -38,6 +38,7 @@
 
 **Goal**: Feedback functionality of chat responses
 - Added a report button on bot responses. If a response is incorrect or uninformative, the user can click on the report button and it will send the question the user asked and the response to a different mongoDB collection named badResponse.
+
 **Issues**: I have a very minor css issue that makes the bot responses wrap the last word of each response
 
 ## References:
