@@ -59,6 +59,19 @@
 
 ---
 
+## 05/30/2023
+
+**Goal**: Start getting Unity to talk with Open AI.
+
+- Looked into methods of integrating python scripts into Unity, doesn't seem to have the full functionality as hoped
+- Looked into importing Open AI into C# but it seems the library's wont work at the moment
+- Successfully experimented with socket between python and C#, may just have a Python server run on a local machine and have the oculus socket questions through it.
+
+**Issues**: In order to socket between the oculus and the python script I would need them on the same network or at least have the laptop portforwarded, I think windows will let me do that but further investigation is needed
+
+---
+
+
 
 ## References:
 1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
