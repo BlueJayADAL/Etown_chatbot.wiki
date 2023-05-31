@@ -71,6 +71,17 @@
 
 ---
 
+## 05/31/2023
+
+**Goal**: Start getting Unity to talk with Open AI, Continue working on socketing
+
+- Fully integrated OpenAI into C# to the degree required with socket
+- Continued work with Unity and developing Unity skills
+- Got a version of ChatGPT to work through unity inputs, sockets through a built in C# script in the game to a python OpenAI script and then sends it back to the game to be displayed
+
+**Issues**: While I have it working through keyboard inputs I don't have it through speech as is the final goal, tomorrow will be spent researching how best to achieve that goal.
+---
+
 
 
 ## References:
