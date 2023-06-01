@@ -47,6 +47,13 @@
 **Issues**: I have a very minor css issue that makes the bot responses wrap the last word of each response
 
 ---
+## 6/1/2023
+
+**Goal**: Research other LLMs
+
+- Fixed a bug with the reports button
+- Spent time learning about other LLMs other than GPT
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
