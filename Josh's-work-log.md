@@ -82,6 +82,15 @@
 **Issues**: While I have it working through keyboard inputs I don't have it through speech as is the final goal, tomorrow will be spent researching how best to achieve that goal.
 ---
 
+## 06/01/2023
+
+**Goal**: Get unity to work with text to speech and start working on getting AI on the oculus
+
+- Got a model of the AI game onto the headset however it is having difficultly reaching out to the data receiver server
+- Text to Speech research shows that oculus has some methods for implementing such functions
+
+**Issues**: Can't connect to the data receiver as hoped, will try to setup a server through ssh, need to figure out keyboard inputs on the oculus quest
+---
 
 
 ## References:
