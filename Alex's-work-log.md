@@ -59,6 +59,12 @@
 - Ensured that the bot was using the answers stored in the vector storage to generate answers
 - Continued research on PaLM2
 ---
+## 6/5/2023
+
+- Spent time reading about how to evaluate the quality of a chat bot
+- Spent some time testing for weak spots on the chat bot. Struggles with more specific questions about departments and only knows some of the buildings.
+- Created a google form for people to fill out at the breakfast event tomorrow.
+--- 
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
