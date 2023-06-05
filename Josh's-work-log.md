@@ -5,7 +5,7 @@
 **Goal**: Start to go through and understand the work done by Matt in the previous projects and install all necessary dependency's and software
 
 - Managed to get older chat GPT-3 software working with Matt's old code fairly well, found some issues that will prevent us from training the model the same way that he managed
-- Started to work on getting through the game files and started setting up necessary files and software for the oculus
+- Started to work on getting through the game files and started setting up necessary files and software for the Oculus
 
 **Issues**: A lot of the methods and functions that where previously used have been made obsolete and no longer function, unity is not showing game-files properly
 
@@ -31,7 +31,7 @@
 - Continued to research into unity and started to build smaller test games
 -looked into file conversion software for the HEIC files that my phone produces
 
-**Issues**: Meshroom is painfully slow at processing the 3D mesh maps, might be something best left to process overnight instead of waiting for each mesh to finish, learning unity is a tad bit slow at the time being but progress it being made. Converting HEIC files from my Iphone is a little bit of a pain but I think I have a good work around
+**Issues**: Meshroom is painfully slow at processing the 3D mesh maps, might be something best left to process overnight instead of waiting for each mesh to finish, learning unity is a tad bit slow at the time being but progress it being made. Converting HEIC files from my IPhone is a little bit of a pain but I think I have a good work around
 
 ---
 
@@ -65,9 +65,9 @@
 
 - Looked into methods of integrating python scripts into Unity, doesn't seem to have the full functionality as hoped
 - Looked into importing Open AI into C# but it seems the library's wont work at the moment
-- Successfully experimented with socket between python and C#, may just have a Python server run on a local machine and have the oculus socket questions through it.
+- Successfully experimented with socket between python and C#, may just have a Python server run on a local machine and have the Oculus socket questions through it.
 
-**Issues**: In order to socket between the oculus and the python script I would need them on the same network or at least have the laptop portforwarded, I think windows will let me do that but further investigation is needed
+**Issues**: In order to socket between the Oculus and the python script I would need them on the same network or at least have the laptop portforwarded, I think windows will let me do that but further investigation is needed
 
 ---
 
@@ -84,12 +84,22 @@
 
 ## 06/01/2023
 
-**Goal**: Get unity to work with text to speech and start working on getting AI on the oculus
+**Goal**: Get unity to work with text to speech and start working on getting AI on the Oculus
 
 - Got a model of the AI game onto the headset however it is having difficultly reaching out to the data receiver server
 - Text to Speech research shows that oculus has some methods for implementing such functions
 
-**Issues**: Can't connect to the data receiver as hoped, will try to setup a server through ssh, need to figure out keyboard inputs on the oculus quest
+**Issues**: Can't connect to the data receiver as hoped, will try to setup a server through ssh, need to figure out keyboard inputs on the Oculus quest
+---
+
+## 06/02/2023
+
+**Goal**: Get unity to work with text to speech and start working on getting AI on the Oculus, work with SSH to send data to the Oculus
+
+- Setup a basic program to allow testing of Data Receiver over the network
+- Found the needed program for text to speech working on figuring out how to work with it at the moment.
+
+**Issues**: Can't make any python imports via ssh at the current time likely need permissions to do so. Text to Speech research has been admittedly slow
 ---
 
 
