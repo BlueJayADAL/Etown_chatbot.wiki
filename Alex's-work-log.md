@@ -54,6 +54,11 @@
 - Fixed a bug with the reports button
 - Spent time learning about other LLMs other than GPT
 ---
+## 6/2/2023
+
+- Ensured that the bot was using the answers stored in the vector storage to generate answers
+- Continued research on PaLM2
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
