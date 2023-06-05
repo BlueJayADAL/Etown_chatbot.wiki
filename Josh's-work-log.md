@@ -102,6 +102,16 @@
 **Issues**: Can't make any python imports via ssh at the current time likely need permissions to do so. Text to Speech research has been admittedly slow
 ---
 
+## 06/02/2023
+
+**Goal**: Get unity to work with text to speech and start working on Speech to Text
+
+- Got TTS to work in Unity using the Oculus SDK Package
+- Started work on getting Speech to Text to work for answer input
+
+**Issues**: Still can't make any python imports via ssh, hopefully Speech to Text will go better than Text to Speech did.
+---
+
 
 ## References:
 1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
