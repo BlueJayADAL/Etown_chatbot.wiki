@@ -102,7 +102,7 @@
 **Issues**: Can't make any python imports via ssh at the current time likely need permissions to do so. Text to Speech research has been admittedly slow
 ---
 
-## 06/02/2023
+## 06/05/2023
 
 **Goal**: Get unity to work with text to speech and start working on Speech to Text
 
@@ -110,6 +110,16 @@
 - Started work on getting Speech to Text to work for answer input
 
 **Issues**: Still can't make any python imports via ssh, hopefully Speech to Text will go better than Text to Speech did.
+---
+
+## 06/06/2023
+
+**Goal**: Get STT working through sockets, send answers back to unity
+
+- Got Speech_Recognition to work in python with the socketed unity data
+- Successfully asked a question through speech and got a spoken response back.
+
+**Issues**: Need to make it so program can be asked more than one question before being restarted
 ---
 
 
