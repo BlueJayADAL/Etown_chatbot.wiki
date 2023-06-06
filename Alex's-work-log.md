@@ -65,6 +65,12 @@
 - Spent some time testing for weak spots on the chat bot. Struggles with more specific questions about departments and only knows some of the buildings.
 - Created a google form for people to fill out at the breakfast event tomorrow.
 --- 
+## 6/6/2023
+
+- looked into dataset for chatbot and how to evaluate our chatbot
+- helped Josh model cube + marker
+- starting to look into connecting josh's program to mine
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
