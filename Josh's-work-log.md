@@ -128,8 +128,9 @@
 
 - Successfully uploaded all needed files and libraries after setting up a new environment using python 3.7 instead of 3.11
 - The program now runs however I believe the ports are giving issues.
+- Started tinkering more with 3D mapping rooms, some success so far.
 
-**Issues**: Unable to send request to the program at the moment with unity giving this error: SocketException: No connection could be made because the target machine actively refused it.
+**Issues**: Unable to send request to the program at the moment with unity giving this error: SocketException: No connection could be made because the target machine actively refused it. Processing time of 3D mapped still takes quite a while.
 
 ---
 
