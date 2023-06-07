@@ -122,6 +122,18 @@
 **Issues**: Need to make it so program can be asked more than one question before being restarted
 ---
 
+## 06/07/2023
+
+**Goal**: Work on uploading DataAudioReciever.py working in the anaconda environment 
+
+- Successfully uploaded all needed files and libraries after setting up a new environment using python 3.7 instead of 3.11
+- The program now runs however I believe the ports are giving issues.
+
+**Issues**: Unable to send request to the program at the moment with unity giving this error: SocketException: No connection could be made because the target machine actively refused it.
+
+---
+
+
 
 ## References:
 1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
