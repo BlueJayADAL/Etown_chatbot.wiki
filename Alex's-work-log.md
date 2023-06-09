@@ -71,6 +71,21 @@
 - helped Josh model cube + marker
 - starting to look into connecting josh's program to mine
 ---
+## 6/7/2023
+
+- Did a lot of reading trying to figure out hot to get sockets to work in my program
+- Having some problems but hopefully they will be resolved tomorrow
+---
+## 6/8/2023
+
+- Still struggling with sockets.
+- I am going to move on to trying HTTP requests because chatGPT suggested that as being an easier way
+---
+## 6/9/2023
+
+- Managed to get a program working that will send a message to my chatbot and receive a message back.
+- Josh and I think he will be able to implement this but currently we have only tested using this on my machine because my bot is locally hosted
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
