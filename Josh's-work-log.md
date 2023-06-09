@@ -134,6 +134,17 @@
 
 ---
 
+## 06/07/2023
+
+**Goal**: Continue working with the 3D mapping the was started yesterday, work on socketing a .wav file to unity instead of sending over a string
+
+- 3D mapped the engineering room with a lot better success than last time, going to attempt another one
+- Ports were configured to allow me to connect unity to the script
+
+**Issues**: Socketing the .wav file has given me a lot of issues so far, still trying a couple of methods, will work more on this tomorrow as well as improving the in game mechanics.
+
+---
+
 
 
 ## References:
