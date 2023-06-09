@@ -134,7 +134,7 @@
 
 ---
 
-## 06/07/2023
+## 06/08/2023
 
 **Goal**: Continue working with the 3D mapping the was started yesterday, work on socketing a .wav file to unity instead of sending over a string
 
