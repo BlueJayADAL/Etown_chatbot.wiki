@@ -156,6 +156,17 @@
 
 ---
 
+## 06/12/2023
+
+**Goal**: Fix the hard crashing issue in unity and get STT implementation fully implemented 
+
+- Rewrote the sending and receiving C# file and added two addition files for actually playing the audio once its received. 
+- 2nd 3D map of engineering room finished, looks really well might have to consider doing the last touch ups in blender however I'm going to wait until I'm further in the game for that.
+- STT Finally works in a demonstrable capacity.
+
+**Issues**: Haven't gotten to test on the oculus or with the new language model yet, will be a goal for tomorrow.
+
+
 
 
 ## References:
