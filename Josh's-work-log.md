@@ -145,6 +145,17 @@
 
 ---
 
+## 06/09/2023
+
+**Goal**: Get .wav file to send to unity, better in-game mechanics, do more 3D mapping
+
+- Successfully got the .wav file over to unity, crashing issue has popped up however every time this is done
+- 3D mapping is looking a lot better but still more room for improvement based upon what we learned with the last map (Add distinguishing marks to room before scan, take lots of picture 200+ is preferable)
+
+**Issues**: Unity is hard crashing every time I run my script now and I'm not 100% sure why.
+
+---
+
 
 
 ## References:
