@@ -86,6 +86,11 @@
 - Managed to get a program working that will send a message to my chatbot and receive a message back.
 - Josh and I think he will be able to implement this but currently we have only tested using this on my machine because my bot is locally hosted
 ---
+## 6/13/2023
+
+- Deployed the chatbot on the google cloud. Still have a lot of issues with it, I don't have the necessary permissions to view so I deployed it on my own to see if it worked and I can access the site but there are some server issues so I will have to figure that out.
+- Hopefully I will have this figured out soon so Josh can send requests and I can focus on looking at the dataset.
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
