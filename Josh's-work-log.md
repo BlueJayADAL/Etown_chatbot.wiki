@@ -177,6 +177,19 @@
 
 **Issues**: Can't use the AI yet as I haven't fully figured out ports yet, The 3D mesh badly lags the game whenever in scene. Game freezes a little when the script is run.
 
+---
+
+## 06/14/2023
+
+**Goal**: Get game working in VR fully, integrate Lipsync
+
+- Can now remote from my laptop to the headset, headset can now make request to the python script.
+- The game is now fully implemented in VR as well as on the computer, can be tested in both environments.
+- Implemented a rudimentary Lipsync script into the game so the model actually appears to be talking when audio is being played
+- Fixed numerous issues with the python script that would cause crashing if blank audio was sent along with if the AI response was blank
+
+**Issues**: Still having that freezing issue while the game is processing questions, game while mechanically mostly complete is really bare on the visual end.
+---
 
 ## References:
 1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
