@@ -166,7 +166,16 @@
 
 **Issues**: Haven't gotten to test on the oculus or with the new language model yet, will be a goal for tomorrow.
 
+---
 
+## 06/13/2023
+
+**Goal**: Start working on porting game over to oculus and make game more interactive
+
+-Got new version of the game to work on the oculus along with a few interactive elements.
+-Cleaned up some of the code a bit to allow for multi-threading and hopefully eliminate some of the lag issues.
+
+**Issues**: Can't use the AI yet as I haven't fully figured out ports yet, The 3D mesh badly lags the game whenever in scene. Game freezes a little when the script is run.
 
 
 ## References:
