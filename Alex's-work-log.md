@@ -91,6 +91,12 @@
 - Deployed the chatbot on the google cloud. Still have a lot of issues with it, I don't have the necessary permissions to view so I deployed it on my own to see if it worked and I can access the site but there are some server issues so I will have to figure that out.
 - Hopefully I will have this figured out soon so Josh can send requests and I can focus on looking at the dataset.
 ---
+## 6/16/2023
+
+- I have the chatbot hosted [here](https://error-54odydxkuq-uc.a.run.app/). It is a little slow sometimes but Josh was able to connect to my api.
+- It was very slow at first because of the mongodb but we changed the access and I think it is running quite a bit faster although still not super fast.
+- I also spend some time this week on the dataset.
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
