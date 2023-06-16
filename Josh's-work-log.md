@@ -201,6 +201,17 @@
 **Issues**: Still having aforementioned freezing issue.
 ---
 
+## 06/16/2023
+
+**Goal**: Work on integrating with Alex's API to get more accurate results
+
+-Successfully got the VR chatbot to work on the dataset for more accurate answers 
+-Worked on tuning the socket request with some limited success
+
+**Issues**: Loading times have gotten even worse while waiting for the response to get back, I think I'll spend most of next week addressing that
+---
+
+
 ## References:
 1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
 2. -[Meshroom Tutorials](https://medium.com/realities-io/getting-started-with-photogrammetry-d0a6ee40cb72)
