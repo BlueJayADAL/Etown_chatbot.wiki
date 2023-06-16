@@ -191,6 +191,16 @@
 **Issues**: Still having that freezing issue while the game is processing questions, game while mechanically mostly complete is really bare on the visual end.
 ---
 
+## 06/15/2023
+
+**Goal**: Work on the visual end of the unity so it looks better.
+
+-Added some different scenes along with visual effects.
+-Learned how to load in different scenes in order to make transitions better game spaces.
+
+**Issues**: Still having aforementioned freezing issue.
+---
+
 ## References:
 1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
 2. -[Meshroom Tutorials](https://medium.com/realities-io/getting-started-with-photogrammetry-d0a6ee40cb72)
