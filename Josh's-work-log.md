@@ -195,8 +195,8 @@
 
 **Goal**: Work on the visual end of the unity so it looks better.
 
--Added some different scenes along with visual effects.
--Learned how to load in different scenes in order to make transitions better game spaces.
+- Added some different scenes along with visual effects.
+- Learned how to load in different scenes in order to make transitions better game spaces.
 
 **Issues**: Still having aforementioned freezing issue.
 ---
@@ -205,8 +205,8 @@
 
 **Goal**: Work on integrating with Alex's API to get more accurate results
 
--Successfully got the VR chatbot to work on the dataset for more accurate answers 
--Worked on tuning the socket request with some limited success
+- Successfully got the VR chatbot to work on the dataset for more accurate answers 
+- Worked on tuning the socket request with some limited success
 
 **Issues**: Loading times have gotten even worse while waiting for the response to get back, I think I'll spend most of next week addressing that
 ---
