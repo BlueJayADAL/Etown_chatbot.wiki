@@ -211,6 +211,16 @@
 **Issues**: Loading times have gotten even worse while waiting for the response to get back, I think I'll spend most of next week addressing that
 ---
 
+## 06/16/2023
+
+**Goal**: Fix freezing issue and work on game in general
+
+- Freezing issues have been eliminated 
+- Worked on making the game a little more interactive
+
+**Issues**: Game is still a little barebones
+---
+
 
 ## References:
 1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
