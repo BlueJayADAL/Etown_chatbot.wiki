@@ -97,6 +97,10 @@
 - It was very slow at first because of the mongodb but we changed the access and I think it is running quite a bit faster although still not super fast.
 - I also spend some time this week on the dataset.
 ---
+## 6/20/23
+
+- Worked on creating finetuning data. Going to take a long time but hopefully it will help with accuracy and increased speed.
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
