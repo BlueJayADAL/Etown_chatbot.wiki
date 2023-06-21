@@ -101,6 +101,11 @@
 
 - Worked on creating finetuning data. Going to take a long time but hopefully it will help with accuracy and increased speed.
 ---
+## 6/21/23
+
+- Spent all day on the fine tuning data. have a lot of stuff in there but definitely need more
+- hoping to get almost all of it done by friday
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
