@@ -231,7 +231,7 @@
 **Issues**: Still hosting the python script locally for the time being
 ---
 
-## 06/21/2023
+## 06/22/2023
 
 **Goal**: Continue on working on the game, start work on presentation materials
 
