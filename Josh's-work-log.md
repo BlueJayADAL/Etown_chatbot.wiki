@@ -211,7 +211,7 @@
 **Issues**: Loading times have gotten even worse while waiting for the response to get back, I think I'll spend most of next week addressing that
 ---
 
-## 06/16/2023
+## 06/20/2023
 
 **Goal**: Fix freezing issue and work on game in general
 
@@ -219,6 +219,16 @@
 - Worked on making the game a little more interactive
 
 **Issues**: Game is still a little barebones
+---
+
+## 06/21/2023
+
+**Goal**: Work on making game feel a little more full, try out google cloud compute
+
+- Not sure if I'm going to be able to make the project work on the google cloud compute engine as is, may need a linux vm setup in it
+- Worked on making the game a little more interactive
+
+**Issues**: Still hosting the python script locally for the time being
 ---
 
 
