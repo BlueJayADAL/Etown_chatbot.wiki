@@ -231,6 +231,16 @@
 **Issues**: Still hosting the python script locally for the time being
 ---
 
+## 06/21/2023
+
+**Goal**: Continue on working on the game, start work on presentation materials
+
+- Added some more interactive elements to the game
+- Strategized with Alex about our upcoming presentation 
+
+**Issues**: Doing a live demo is going to be tough and possibly error prone, at the very least I'm going to want a video a backup.
+---
+
 
 ## References:
 1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
