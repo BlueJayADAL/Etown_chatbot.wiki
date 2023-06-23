@@ -241,6 +241,19 @@
 **Issues**: Doing a live demo is going to be tough and possibly error prone, at the very least I'm going to want a video a backup.
 ---
 
+## 06/23/2023
+
+**Goal**: Make game more user friendly, work on general improvements
+
+- Made it so the game gives you a little more instruction than assuming the player already knows the controls
+- Experimented with using controller free hand tracking 
+
+**Issues**: No note worthy issues today, might start asking other SCARP students who haven't scene the project yet to give some input
+---
+
+
+
+---
 
 ## References:
 1. [NLPTalk](https://github.com/MattGroho/NLPTalk)
