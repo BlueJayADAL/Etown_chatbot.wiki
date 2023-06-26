@@ -251,6 +251,15 @@
 **Issues**: No note worthy issues today, might start asking other SCARP students who haven't scene the project yet to give some input
 ---
 
+## 06/26/2023
+
+**Goal**: Make the game more Etown Orientated 
+
+- Changed the model to a blue jay instead of unity-Chan, can switch between rather easily
+- Added a preliminary Computer Science Lounge room to the game.
+
+**Issues**: Still unsure if I want to do I live demonstration or prerecord something to present this Friday.
+---
 
 
 
