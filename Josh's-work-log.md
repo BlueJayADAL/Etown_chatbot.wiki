@@ -270,6 +270,17 @@
 **Issues**: Connection can be a little spotty at times, trying to figure out why that is
 ---
 
+## 06/28/2023
+
+**Goal**: Work on presentation with Alex and Fix VR connection issues
+
+- Fixed the connection issues, appeared to be an issue caused by manually uploading files to Oculus instead of through unity
+- Worked on presentation for this Friday
+
+**Issues**: While the delay is expected between sending the question and receiving an answer it is taking upwards of around 20s when using the Cloud VM
+---
+
+
 
 
 
