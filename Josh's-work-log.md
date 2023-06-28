@@ -261,6 +261,15 @@
 **Issues**: Still unsure if I want to do I live demonstration or prerecord something to present this Friday.
 ---
 
+## 06/27/2023
+
+**Goal**: Upload game to google cloud VM
+
+- Got the program to work over google cloud meaning the headset only needs internet access instead of being hooked up to a specific computer
+
+**Issues**: Connection can be a little spotty at times, trying to figure out why that is
+---
+
 
 
 
