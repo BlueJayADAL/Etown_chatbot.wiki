@@ -117,6 +117,11 @@
 - The only issue is for some reason there are a couple things in the data set that the bot claims to not know (for example it claims to not know that betty rider is the president)
 - goals for this week will be to get the presentation to a good state for friday and try to get the bot a better domain name.
 ---
+## 6/28/23
+
+- Josh and I have a general layout and idea of how we want the presentation to go.
+- Tomorrow we will do a run through with Dr. Wang and make some adjustments. Tomorrow will mainly be practice for the presentation on Friday
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
