@@ -106,6 +106,17 @@
 - Spent all day on the fine tuning data. have a lot of stuff in there but definitely need more
 - hoping to get almost all of it done by friday
 ---
+## 6/22/23 - 6/26/23
+
+- Spent almost all of my time on the data set.
+---
+## 6/27/23
+
+- Ingested the new dataset into the vector database.
+- The bot works well giving correct information most of the time and not always giving the same exact answer.
+- The only issue is for some reason there are a couple things in the data set that the bot claims to not know (for example it claims to not know that betty rider is the president)
+- goals for this week will be to get the presentation to a good state for friday and try to get the bot a better domain name.
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
