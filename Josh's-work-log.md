@@ -280,6 +280,27 @@
 **Issues**: While the delay is expected between sending the question and receiving an answer it is taking upwards of around 20s when using the Cloud VM
 ---
 
+## 06/28/2023
+
+**Goal**: Work on presentation with Alex and Fix VR connection issues
+
+- Fixed the connection issues, appeared to be an issue caused by manually uploading files to Oculus instead of through unity
+- Worked on presentation for this Friday
+
+**Issues**: While the delay is expected between sending the question and receiving an answer it is taking upwards of around 20s when using the Cloud VM
+---
+
+## 06/29/2023
+
+**Goal**: Practice and make adjustments to presentation as needed
+
+- Practiced the presentation with Alex
+- Made some adjustments as necessary 
+
+**Issues**: Nothing of note
+---
+
+
 
 
 
