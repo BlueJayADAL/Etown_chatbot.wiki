@@ -300,6 +300,16 @@
 **Issues**: Nothing of note
 ---
 
+## 07/05/2023
+
+**Goal**: Work on game improvements
+
+- Made it so the the player can now adjust what ports and i.p. address is accessed in game for the EtownChat Bot, this will hopefully in the future allow people to run the code on completely different machines without the need to edit game code.
+- Made some adjustments as necessary 
+
+**Issues**: Nothing of note
+---
+
 
 
 
