@@ -122,6 +122,23 @@
 - Josh and I have a general layout and idea of how we want the presentation to go.
 - Tomorrow we will do a run through with Dr. Wang and make some adjustments. Tomorrow will mainly be practice for the presentation on Friday
 ---
+## 6/29/23
+
+- Pretty much have the presentation where we want it. Hopefully everything goes smoothly tomorrow.
+---
+## 6/30/23
+
+- Presentation was good except our VR demonstration video didn't play audio.
+---
+## 7/5/23
+
+- Looking into Google bard, and how to go about evaluating our chatbot
+- Also it is time to start writing our paper
+---
+## 7/6/23
+
+- We got a little bit of our paper done. Needs a lot more work but we will get there
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
