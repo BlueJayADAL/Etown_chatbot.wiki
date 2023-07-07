@@ -308,6 +308,17 @@
 - Made some adjustments as necessary 
 
 **Issues**: Nothing of note
+
+---
+
+## 07/06/2023
+
+**Goal**: Work on game improvements and paper
+
+- Code now automatically gets your ipv4 address and tells you it instead of having to manually input it
+- Started work in the introduction portion of the paper 
+
+**Issues**: Paper writing is slow and we are unable to finish the entirety of it
 ---
 
 
