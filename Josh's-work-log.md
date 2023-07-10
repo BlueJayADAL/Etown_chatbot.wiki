@@ -321,6 +321,16 @@
 **Issues**: Paper writing is slow and we are unable to finish the entirety of it
 ---
 
+## 07/07/2023
+
+**Goal**: Work on registration for landmark and general paper
+
+- Registered for presentations
+- Continued working on what I could for the final paper
+
+**Issues**: Paper writing is slow and we are unable to finish the entirety of it
+---
+
 
 
 
