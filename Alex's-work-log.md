@@ -139,6 +139,10 @@
 
 - We got a little bit of our paper done. Needs a lot more work but we will get there
 ---
+## 7/10/23
+
+- made a series of questions and ran some tests on the chatbot to test accuracy
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
