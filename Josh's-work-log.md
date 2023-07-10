@@ -331,6 +331,16 @@
 **Issues**: Paper writing is slow and we are unable to finish the entirety of it
 ---
 
+## 07/10/2023
+
+**Goal**: General Optimizations 
+
+- Helped work out kinks in the Chatbot training
+- Started preliminary documentation for game
+
+**Issues**: Nothing of note
+---
+
 
 
 
