@@ -331,6 +331,26 @@
 **Issues**: Paper writing is slow and we are unable to finish the entirety of it
 ---
 
+## 07/11/2023
+
+**Goal**: General Optimizations 
+
+- Helped work out kinks in the Chatbot training
+- Started preliminary documentation for game, added some user friendly features
+
+**Issues**: Nothing of note
+---
+
+## 07/12/2023
+
+**Goal**: Testing of the VR headset outside of the normal environment 
+
+- Tried out the VR headset in a different location than normal
+
+**Issues**: Nothing of note
+---
+
+
 ## 07/10/2023
 
 **Goal**: General Optimizations 
