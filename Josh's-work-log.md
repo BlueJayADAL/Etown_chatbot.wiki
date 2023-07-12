@@ -331,6 +331,18 @@
 **Issues**: Paper writing is slow and we are unable to finish the entirety of it
 ---
 
+
+## 07/10/2023
+
+**Goal**: General Optimizations 
+
+- Helped work out kinks in the Chatbot training
+- Started preliminary documentation for game
+
+**Issues**: Nothing of note
+---
+
+
 ## 07/11/2023
 
 **Goal**: General Optimizations 
@@ -346,20 +358,9 @@
 **Goal**: Testing of the VR headset outside of the normal environment 
 
 - Tried out the VR headset in a different location than normal
+- Tested out VR with Python 3.11, major improvements to performance. Cut about 11 seconds off of processing time down to 4 seconds total
 
 **Issues**: Nothing of note
----
-
-
-## 07/10/2023
-
-**Goal**: General Optimizations 
-
-- Helped work out kinks in the Chatbot training
-- Started preliminary documentation for game
-
-**Issues**: Nothing of note
----
 
 
 
