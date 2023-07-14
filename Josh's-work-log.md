@@ -361,7 +361,25 @@
 - Tested out VR with Python 3.11, major improvements to performance. Cut about 11 seconds off of processing time down to 4 seconds total
 
 **Issues**: Nothing of note
+---
 
+## 07/13/2023
+
+**Goal**: Work on presentation for Dr. Batista 
+
+- Worked with Alex to come up with a plan for toms presentation
+
+**Issues**: Nothing of note
+---
+
+## 07/14/2023
+
+**Goal**: Present for Dr. Batista 
+
+- Presented for Dr. Batista's students
+
+**Issues**: Nothing of note
+---
 
 
 
