@@ -143,6 +143,10 @@
 
 - made a series of questions and ran some tests on the chatbot to test accuracy
 ---
+## 7/18/23
+
+- Been doing a lot of testing and preparation for the presentation on Thursday
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
