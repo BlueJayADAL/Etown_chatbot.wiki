@@ -381,6 +381,16 @@
 **Issues**: Nothing of note
 ---
 
+## 07/17/2023
+
+**Goal**: Stability testing on game and working presentation for landmark 
+
+- Worked on final presentation for landmark, mostly recycling old one.
+- Did some stability testing on the VR in different conditions.
+
+**Issues**: Nothing of note
+---
+
 
 
 
