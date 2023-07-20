@@ -147,6 +147,10 @@
 
 - Been doing a lot of testing and preparation for the presentation on Thursday
 ---
+## 7/19/32
+
+- Fine tuned the presentation so we are all ready to go for tomorrow.
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
