@@ -147,9 +147,13 @@
 
 - Been doing a lot of testing and preparation for the presentation on Thursday
 ---
-## 7/19/32
+## 7/19/23
 
 - Fine tuned the presentation so we are all ready to go for tomorrow.
+---
+## 7/20/23
+
+- Presentation went well at Landmarks! Everything flowed smoothly and I think we answered all of the questions well. It was also fun to check out everyone else's projects!
 ---
 
 ## References:
