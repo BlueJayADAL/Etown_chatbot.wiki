@@ -391,6 +391,34 @@
 **Issues**: Nothing of note
 ---
 
+## 07/18/2023
+
+**Goal**: Work on and practice presentation 
+
+- Worked on and practiced the presentation 
+
+**Issues**: Nothing of note
+---
+
+## 07/19/2023
+
+**Goal**: Work on and practice presentation 
+
+- Worked on and practiced the presentation 
+- Record new video for Landmark
+
+**Issues**: Nothing of note
+---
+
+## 07/20/2023
+
+**Goal**: Landmark Day
+
+- Presented our final presentation for SCARP
+
+**Issues**: Nothing of note
+---
+
 
 
 
