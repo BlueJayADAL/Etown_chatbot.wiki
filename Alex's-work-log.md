@@ -155,6 +155,10 @@
 
 - Presentation went well at Landmarks! Everything flowed smoothly and I think we answered all of the questions well. It was also fun to check out everyone else's projects!
 ---
+## 7/24/23
+
+- Josh and I are mainly focusing on the paper for now
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
