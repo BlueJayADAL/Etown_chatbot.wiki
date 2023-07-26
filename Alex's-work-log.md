@@ -159,6 +159,10 @@
 
 - Josh and I are mainly focusing on the paper for now
 ---
+## 7/25/23
+
+- We have gotten pretty far with the paper. Just having one issue with formatting certain diagrams on the page.
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
