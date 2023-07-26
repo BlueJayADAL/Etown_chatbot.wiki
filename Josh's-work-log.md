@@ -419,6 +419,25 @@
 **Issues**: Nothing of note
 ---
 
+## 07/24/2023
+
+**Goal**: Work on our final paper
+
+- Worked on our final paper
+
+**Issues**: Nothing of note
+---
+
+## 07/25/2023
+
+**Goal**: Work on our final paper and update GitHub with final code
+
+- Worked on our final paper
+- Attempted to update the GitHub
+
+**Issues**: GitHub is having issues updating since I tried to upload a file over 100mb, even after deleting said file GitHub will no longer allow me to push anything without an error
+---
+
 
 
 
