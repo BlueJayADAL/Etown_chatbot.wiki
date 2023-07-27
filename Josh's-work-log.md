@@ -438,6 +438,15 @@
 **Issues**: GitHub is having issues updating since I tried to upload a file over 100mb, even after deleting said file GitHub will no longer allow me to push anything without an error
 ---
 
+## 07/26/2023
+
+**Goal**: Work on our final paper and update GitHub with final code
+
+- Worked on our final paper
+- Started new local repo in order to fix the issue that I was having yesterday 
+
+**Issues**: Nothing of note
+---
 
 
 
