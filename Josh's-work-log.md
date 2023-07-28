@@ -448,6 +448,26 @@
 **Issues**: Nothing of note
 ---
 
+## 07/27/2023
+
+**Goal**: Work on our final paper
+
+- Worked on our final paper
+
+**Issues**: Nothing of note
+---
+
+## 07/28/2023
+
+**Goal**: Make final revisions to paper and submit
+
+- Made some final last minute changes to our paper
+- Submitted the paper
+- Made sure E164 was clear of all our stuff
+
+**Issues**: Nothing of note
+---
+
 
 
 
