@@ -163,6 +163,17 @@
 
 - We have gotten pretty far with the paper. Just having one issue with formatting certain diagrams on the page.
 ---
+## 7/26/23
+
+- Still Focusing on paper. Just need to get a lot of work done on the related works section.
+---
+## 7/27/23
+
+- Changed the flowcharts to look better
+- Fixed up some other minor issues with the paper
+- Worked on my personal reflection a bit
+- Also updated Web ReadME file
+---
 
 ## References:
 1. [LangChain Chat - Next.js](https://github.com/zahidkhawaja/langchain-chat-nextjs)
